@@ -21,7 +21,7 @@ RUN mvn package
 #
 # Run
 #
-FROM FROM eclipse-temurin:8-jdk
+FROM  eclipse-temurin:8-jdk
 
 EXPOSE 8080
 
