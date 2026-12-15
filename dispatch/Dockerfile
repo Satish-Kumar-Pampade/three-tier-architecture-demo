@@ -1,4 +1,4 @@
-FROM golang:1.23
+FROM golang:1.24 AS builder
 
 WORKDIR /go/src/app
 
